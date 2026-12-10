@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://casadaimpressora2025-dot.github.io/casadaimpressora/sitemap.xml
