@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Manutenção e conserto de impressoras em Crato, Juazeiro do Norte e Barbalha. Serviço técnico independente multimarcas (Epson, HP, Canon, Brother, Samsung). Orçamento via WhatsApp.">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17875803657"></script>
@@ -13,7 +14,7 @@
   gtag('config', 'AW-17875803657');
 </script>
 
-<title>Casa da Impressora | Manutenção de Impressoras em Crato</title>
+<title>Casa da Impressora | Manutenção de Impressoras em Crato e Cariri</title>
 
 <style>
 :root {
@@ -139,6 +140,13 @@ h2{
     padding-left:12px;
 }
 
+h3{
+    color:var(--azul);
+    margin-top:26px;
+    margin-bottom:10px;
+    font-size:18px;
+}
+
 p{line-height:1.7;color:#333;}
 
 /* BLOCO AUTORIDADE */
@@ -157,11 +165,69 @@ p{line-height:1.7;color:#333;}
 
 .autoridade li{
     margin-bottom:8px;
+    color:#222;
+}
+
+/* GRID DE SERVIÇOS */
+.servicos-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:14px;
+    margin:16px 0 22px;
+}
+
+.servico-card{
+    background:#f7fbff;
+    border:1px solid rgba(11,60,93,.15);
+    border-radius:10px;
+    padding:16px;
+}
+
+.servico-card strong{
+    display:block;
+    color:var(--azul);
+    font-size:15px;
+    margin-bottom:6px;
+}
+
+.servico-card p{
+    margin:0;
+    font-size:13.5px;
+    line-height:1.55;
+    color:#333;
+}
+
+/* FAQ */
+.faq-list{
+    margin-top:12px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.faq-item{
+    border:1px solid rgba(11,60,93,.18);
+    border-radius:10px;
+    background:#f9fcff;
+    padding:14px 16px;
+}
+
+.faq-item summary{
+    font-weight:800;
+    color:var(--azul);
+    cursor:pointer;
+    font-size:14.5px;
+}
+
+.faq-item p{
+    margin:10px 0 0;
+    font-size:13.5px;
+    line-height:1.6;
 }
 
 /* BLOCO EMPRESA (CNPJ/ENDEREÇO/CONTATO) */
 .empresa{
-    margin-top:18px;
+    margin-top:22px;
     padding:16px;
     border-radius:10px;
     background:#fffaf0;
@@ -224,13 +290,14 @@ footer a{
 <header>
   <div class="topo">
     <div class="logo">
-      <img src="logo.png" alt="Casa da Impressora">
+      <img src="logo.png" alt="Casa da Impressora - Manutenção de Impressoras em Crato">
     </div>
     <div class="banner"></div>
   </div>
 
   <nav class="nav" aria-label="Navegação principal">
     <a href="index.html">Início</a>
+    <a href="agendamento.html">Agendar Avaliação</a>
     <a href="contato.html">Contato</a>
     <a href="politica.html">Política e Privacidade</a>
   </nav>
@@ -262,71 +329,67 @@ footer a{
   <div class="autoridade">
     <strong>Como trabalhamos</strong>
     <ul>
-      <li>✅ Atendimento local em Crato/CE e região</li>
-      <li>✅ Manutenção preventiva e corretiva</li>
+      <li>✅ Atendimento local em <strong>Crato, Juazeiro do Norte, Barbalha</strong> e região do Cariri</li>
+      <li>✅ Manutenção preventiva e corretiva para residências, escritórios e empresas</li>
       <li>✅ Serviço técnico <strong>independente e multimarcas</strong></li>
-      <li>✅ Orçamento sem compromisso via WhatsApp</li>
+      <li>✅ Avaliação transparente e orçamento sem compromisso via WhatsApp</li>
     </ul>
   </div>
 
   <p>
-    Impressora parou, falhando ou não imprime? Você fala direto com quem resolve — sem enrolação.
+    Impressora parou, está falhando na impressão, puxando várias folhas ou apresentando luzes piscando?
+    Na <strong>Casa da Impressora</strong> você fala direto com o técnico — sem enrolação.
   </p>
 
+  <h3>🔧 Principais Serviços Realizados</h3>
+  <div class="servicos-grid">
+    <div class="servico-card">
+      <strong>Cabeça de Impressão e Falhas de Cor</strong>
+      <p>Desentupimento técnico, limpeza de bicos e correção de falhas ou mistura de cores em impressoras jato de tinta e tanque.</p>
+    </div>
+    <div class="servico-card">
+      <strong>Tanque de Tinta e Bulk Ink</strong>
+      <p>Revisão completa de mangueiras, eliminação de ar no sistema, troca de dampers e ajustes de fluxo de tinta.</p>
+    </div>
+    <div class="servico-card">
+      <strong>Tração de Papel e Engrenagens</strong>
+      <p>Troca de roletes puxadores, separadores de papel, limpeza de sensores e solução para atolamento frequente.</p>
+    </div>
+    <div class="servico-card">
+      <strong>Almofadas e Reset de Contador</strong>
+      <p>Substituição ou adaptação de reservatório de descarte de tinta e reset de contador de almofadas cheias.</p>
+    </div>
+    <div class="servico-card">
+      <strong>Manutenção Preventiva e Revisão</strong>
+      <p>Limpeza interna, lubrificação de eixo, alinhamento e calibração para aumentar a vida útil do equipamento.</p>
+    </div>
+    <div class="servico-card">
+      <strong>Impressoras Laser e Multifuncionais</strong>
+      <p>Diagnóstico de unidade fusora, limpeza de scanner, troca de peças desgastadas e manutenção geral.</p>
+    </div>
+  </div>
+
+  <h3>🖨️ Marcas Atendidas (Serviço Multimarcas Independente)</h3>
   <p>
-    Limpeza técnica, ajustes, troca de peças e manutenção completa para residências e empresas.
+    Realizamos manutenção fora de garantia nas principais marcas do mercado, incluindo
+    <strong>Epson (EcoTank), HP (DeskJet, OfficeJet, Ink Tank, LaserJet), Canon (Mega Tank), Brother e Samsung</strong>.
+    <em>Reforçamos que atuamos como assistência técnica independente, sem vínculo com os fabricantes.</em>
   </p>
 
-  <!-- INFORMAÇÕES DA EMPRESA (AJUDA MUITO NA POLÍTICA) -->
-  <div class="empresa">
-    <strong>Informações da empresa:</strong><br>
-    <strong>Casa da Impressora</strong> — CNPJ: <strong>63.826.011/0001-45</strong><br>
-    Endereço: <strong>Rua José Leal Neto, 68 — Seminário — Crato/CE</strong><br>
-    WhatsApp: <a href="https://wa.me/5588993687542" target="_blank" rel="noopener">(88) 99368-7542</a> •
-    E-mail: <a href="mailto:casadaimpressora2025@gmail.com">casadaimpressora2025@gmail.com</a><br>
-    <em>Serviço técnico independente e multimarcas. Não somos assistência autorizada de fabricantes.</em>
-  </div>
+  <h3>❓ Perguntas Frequentes</h3>
+  <div class="faq-list">
+    <details class="faq-item">
+      <summary>Vocês fazem orçamento antes de executar o conserto?</summary>
+      <p>Sim. Após a avaliação técnica do equipamento, informamos o diagnóstico e o valor completo do serviço antes de realizar qualquer troca de peça ou reparo.</p>
+    </details>
 
-  <!-- BOTÕES -->
-  <div class="buttons">
-    <a class="whatsapp"
-       href="https://wa.me/5588993687542?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento%20para%20conserto%20de%20impressora."
-       target="_blank" rel="noopener">
-       💬 Solicitar Orçamento
-    </a>
+    <details class="faq-item">
+      <summary>Atendem apenas em Crato ou também em cidades vizinhas?</summary>
+      <p>Nossa oficina fica no bairro Seminário, em Crato/CE, e atendemos clientes de toda a região do Cariri, incluindo Juazeiro do Norte e Barbalha.</p>
+    </details>
 
-    <a class="agendar" href="agendamento.html">
-       🗓️ Agendar Avaliação
-    </a>
+    <details class="faq-item">
+      <summary>Vocês são assistência autorizada das marcas?</summary>
+      <p>Não. Somos uma assistência técnica independente e multimarcas especializada em manutenção preventiva e corretiva fora da garantia de fábrica.</p>
+    </details>
 
-    <a class="contato" href="contato.html">
-       📍 Página de Contato
-    </a>
-
-    <a class="instagram"
-       href="https://www.instagram.com/casaimpressora"
-       target="_blank" rel="noopener">
-       Instagram
-    </a>
-
-    <a class="email"
-       href="mailto:casadaimpressora2025@gmail.com">
-       E-mail
-    </a>
-  </div>
-
-  <p style="margin-top:18px;font-size:13px;color:#444;text-align:center;">
-    <strong>Serviço técnico independente e multimarcas.</strong>
-    Não somos assistência técnica autorizada e não temos vínculo com fabricantes.
-  </p>
-</section>
-
-<footer>
-  © 2026 Casa da Impressora — Crato/CE<br>
-  CNPJ: 63.826.011/0001-45 • Rua José Leal Neto, 68 — Seminário<br>
-  Serviço técnico independente e multimarcas. Não somos assistência autorizada de fabricantes.<br>
-  <a href="index.html">Início</a> • <a href="contato.html">Contato</a> • <a href="politica.html">Política e Privacidade</a>
-</footer>
-
-</body>
-</html>
