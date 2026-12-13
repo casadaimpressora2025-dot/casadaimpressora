@@ -1,23 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org + /schemas/sitemap/0.9">
   <url>
-    <loc>https://casadaimpressora2025-dot.github.io/casadaimpressora/</loc>
+    <loc>https://casadaimpressora.com/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://casadaimpressora2025-dot.github.io/casadaimpressora/impressao.html</loc>
+    <loc>https://casadaimpressora.com/impressao.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://casadaimpressora2025-dot.github.io/casadaimpressora/locacao.html</loc>
+    <loc>https://casadaimpressora.com/locacao.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://casadaimpressora2025-dot.github.io/casadaimpressora/politica.html</loc>
+    <loc>https://casadaimpressora.com/politica.html</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://casadaimpressora.com/dicas.html</loc></url>
+  <url><loc>https://casadaimpressora.com/contato.html</loc></url>
+  <url><loc>https://casadaimpressora.com/agendamento.html</loc></url>
+  <url><loc>https://casadaimpressora.com/melhores-impressoras.html</loc></url>
+  <url><loc>https://casadaimpressora.com/epson-ou-hp.html</loc></url>
+  <url><loc>https://casadaimpressora.com/tintas-recomendadas.html</loc></url>
 </urlset>
