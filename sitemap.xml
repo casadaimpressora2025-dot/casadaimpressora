@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://casadaimpressora.com/</loc>
     <lastmod>2026-12-10</lastmod>
@@ -26,4 +26,5 @@
   <url><loc>https://casadaimpressora.com/melhores-impressoras.html</loc></url>
   <url><loc>https://casadaimpressora.com/epson-ou-hp.html</loc></url>
   <url><loc>https://casadaimpressora.com/tintas-recomendadas.html</loc></url>
+  <url><loc>https://casadaimpressora.com/melhor-impressora-escritorio.html</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
