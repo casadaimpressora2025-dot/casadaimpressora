@@ -4,7 +4,7 @@ window.PRODUTOS = [
     "titulo": "Epson EcoTank L3250",
     "categoria": "Impressoras",
     "descricao": "Multifuncional para casa e pequenos escritórios; compare custo de tinta e garantia.",
-    "afiliado": "https://meli.la/2Tf2DWn",
+    "afiliado": "https://meli.la/2xFX5f1",
     "imagem": "catalogo/produto-01.webp"
   },
   {

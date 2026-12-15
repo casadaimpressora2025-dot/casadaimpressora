@@ -2,29 +2,65 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://casadaimpressora.com/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://casadaimpressora.com/impressao.html</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casadaimpressora.com/locacao.html</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casadaimpressora.com/politica.html</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.3</priority>
   </url>
-  <url><loc>https://casadaimpressora.com/dicas.html</loc></url>
-  <url><loc>https://casadaimpressora.com/contato.html</loc></url>
-  <url><loc>https://casadaimpressora.com/agendamento.html</loc></url>
-  <url><loc>https://casadaimpressora.com/melhores-impressoras.html</loc></url>
-  <url><loc>https://casadaimpressora.com/epson-ou-hp.html</loc></url>
-  <url><loc>https://casadaimpressora.com/tintas-recomendadas.html</loc></url>
-  <url><loc>https://casadaimpressora.com/melhor-impressora-escritorio.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url>
+    <loc>https://casadaimpressora.com/dicas.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/contato.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/agendamento.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/melhores-impressoras.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/epson-ou-hp.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/tintas-recomendadas.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/melhor-impressora-escritorio.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/epson-l3250-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/brother-dcp-t530dw-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/canon-g3110-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/epson-wf-c5810-bulk-ink-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/epson-am-c400-desbloqueada-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/epson-t3170-bulk-ink-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/brother-hl-l8360cdw-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/brother-hl-l1222v-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/brother-hl-l5212dn-vale-a-pena.html</loc>
+  </url>
+  <url>
+    <loc>https://casadaimpressora.com/epson-l18050-fotografica-vale-a-pena.html</loc>
+  </url>
 </urlset>
