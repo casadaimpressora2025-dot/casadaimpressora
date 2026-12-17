@@ -283,6 +283,17 @@ footer a{
     .topo{flex-direction:column;}
     .banner{height:200px;}
 }
+
+/* REDES SOCIAIS */
+.redes-sociais{text-align:center;padding:24px 20px;}
+.redes-sociais h2{border:0;padding:0;margin:0 0 10px;color:var(--azul);}
+.botoes-redes{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;margin-top:18px;}
+.botao-social{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 25px;border-radius:10px;color:#fff;text-decoration:none;font-weight:800;transition:transform .2s,opacity .2s;}
+.botao-social:hover{transform:translateY(-3px);opacity:.9;}
+.botao-social:focus-visible{outline:3px solid var(--azul);outline-offset:3px;}
+.botao-instagram{background:linear-gradient(45deg,#a83b16,#c13584,#833ab4);}
+.botao-youtube{background:#c00;}
+.botao-social svg{width:24px;height:24px;flex-shrink:0;}
 </style>
 </head>
 
@@ -401,6 +412,21 @@ footer a{
     </details>
 
 
+  </div>
+</section>
+
+<section class="redes-sociais" aria-labelledby="titulo-redes">
+  <h2 id="titulo-redes">Siga nossas redes sociais</h2>
+  <p>Acompanhe nossas dicas, manutenções e novidades sobre impressoras.</p>
+  <div class="botoes-redes">
+    <a class="botao-social botao-instagram" href="https://www.instagram.com/casa_da_impressora__crato/" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+      Instagram
+    </a>
+    <a class="botao-social botao-youtube" href="https://www.youtube.com/@CasaDaImpressora-m6f/shorts" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5"/><path d="M10 8 L17 12 L10 16 Z" fill="#c00"/></svg>
+      YouTube
+    </a>
   </div>
 </section>
 </body>
